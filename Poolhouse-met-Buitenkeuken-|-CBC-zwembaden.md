@@ -1,0 +1,1 @@
+Met CBC u aangepaste [poolhouse met buitenkeuken](https://www.cbc-zwembaden.be/poolhouse/), loungeruimte en luxueuze sanitaire voorzieningen.
